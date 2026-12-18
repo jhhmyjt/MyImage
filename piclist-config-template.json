@@ -1,0 +1,13 @@
+{
+  "picBed": {
+    "current": "github",
+    "uploader": "github",
+    "github": {
+      "repo": "<你的GitHub用户名>/MyImage",
+      "branch": "main",
+      "token": "<你的GitHub_Fine_Grained_PAT>",
+      "path": "img/",
+      "customUrl": "https://cdn.jsdelivr.net/gh/<你的GitHub用户名>/MyImage@main"
+    }
+  }
+}
